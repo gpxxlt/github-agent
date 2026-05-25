@@ -131,7 +131,7 @@ def run(owner: str, repo: str, question: str) -> dict:
 
     os.makedirs(TRACES_DIR, exist_ok=True)
     slug = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
-    trace_path = os.path.join(TRACES_DIR, f"{owner}_{repo}_{slug}.json")
+    trace_path = os.path.join(TRACES_DIR, f"trace_{owner}_{repo}_{slug}.json")
     with open(trace_path, "w") as f:
         json.dump(trace, f, indent=2)
 

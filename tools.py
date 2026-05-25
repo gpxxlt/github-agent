@@ -79,7 +79,7 @@ def get_recent_commits(owner: str, repo: str, days: int = 30) -> list[dict]:
 def get_issues_summary(owner: str, repo: str, state: str = "open", days: int = 30) -> dict:
     since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
     data = _get_list(
-        f"/repos/{owner}{repo}/issues",
+        f"/repos/{owner}/{repo}/issues",
         params={"state": state, "since": since, "per_page": 100},
     )
     

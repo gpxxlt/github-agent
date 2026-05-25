@@ -1,0 +1,2233 @@
+{
+  "query": "Is anthropics/claude-cookbooks gaining or losing momentum over the last 6 months?",
+  "repo": "anthropics/claude-cookbooks",
+  "model": "claude-sonnet-4-6",
+  "steps": [
+    {
+      "step": 0,
+      "timestamp": "2026-05-24T20:58:21.406044+00:00",
+      "stop_reason": "tool_use",
+      "input_tokens": 1530,
+      "output_tokens": 433,
+      "tool_calls": [
+        {
+          "name": "get_repo_metadata",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks"
+          }
+        },
+        {
+          "name": "get_contributors",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks",
+            "limit": 20
+          }
+        },
+        {
+          "name": "get_recent_commits",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks",
+            "days": 180
+          }
+        },
+        {
+          "name": "get_issues_summary",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks",
+            "days": 180,
+            "state": "all"
+          }
+        },
+        {
+          "name": "get_recent_prs",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks",
+            "days": 180,
+            "state": "all"
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_repo_metadata",
+          "result": {
+            "full_name": "anthropics/claude-cookbooks",
+            "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+            "stars": 43741,
+            "forks": 5017,
+            "open_issues": 206,
+            "language": "Jupyter Notebook",
+            "created_at": "2023-08-15T20:23:51Z",
+            "updated_at": "2026-05-24T20:52:25Z",
+            "pushed_at": "2026-05-23T08:40:20Z",
+            "license": "MIT License",
+            "topics": []
+          }
+        },
+        {
+          "name": "get_contributors",
+          "result": [
+            {
+              "login": "zealoushacker",
+              "contributions": 118,
+              "profile": "https://github.com/zealoushacker"
+            },
+            {
+              "login": "alexalbertt",
+              "contributions": 61,
+              "profile": "https://github.com/alexalbertt"
+            },
+            {
+              "login": "PedramNavid",
+              "contributions": 59,
+              "profile": "https://github.com/PedramNavid"
+            },
+            {
+              "login": "saflamini",
+              "contributions": 37,
+              "profile": "https://github.com/saflamini"
+            },
+            {
+              "login": "maheshmurag",
+              "contributions": 24,
+              "profile": "https://github.com/maheshmurag"
+            },
+            {
+              "login": "zack-anthropic",
+              "contributions": 18,
+              "profile": "https://github.com/zack-anthropic"
+            },
+            {
+              "login": "GarvanD",
+              "contributions": 17,
+              "profile": "https://github.com/GarvanD"
+            },
+            {
+              "login": "montanalow",
+              "contributions": 16,
+              "profile": "https://github.com/montanalow"
+            },
+            {
+              "login": "jsham042",
+              "contributions": 15,
+              "profile": "https://github.com/jsham042"
+            },
+            {
+              "login": "Briiick",
+              "contributions": 14,
+              "profile": "https://github.com/Briiick"
+            },
+            {
+              "login": "elie",
+              "contributions": 12,
+              "profile": "https://github.com/elie"
+            },
+            {
+              "login": "rlancemartin",
+              "contributions": 11,
+              "profile": "https://github.com/rlancemartin"
+            },
+            {
+              "login": "Adriaan-ANT",
+              "contributions": 11,
+              "profile": "https://github.com/Adriaan-ANT"
+            },
+            {
+              "login": "JiriDeJonghe",
+              "contributions": 10,
+              "profile": "https://github.com/JiriDeJonghe"
+            },
+            {
+              "login": "claude",
+              "contributions": 9,
+              "profile": "https://github.com/claude"
+            },
+            {
+              "login": "markn-ant",
+              "contributions": 9,
+              "profile": "https://github.com/markn-ant"
+            },
+            {
+              "login": "ashprabaker",
+              "contributions": 8,
+              "profile": "https://github.com/ashprabaker"
+            },
+            {
+              "login": "eltociear",
+              "contributions": 7,
+              "profile": "https://github.com/eltociear"
+            },
+            {
+              "login": "cal-anthropic",
+              "contributions": 7,
+              "profile": "https://github.com/cal-anthropic"
+            },
+            {
+              "login": "davidhershey",
+              "contributions": 5,
+              "profile": "https://github.com/davidhershey"
+            }
+          ]
+        },
+        {
+          "name": "get_recent_commits",
+          "result": [
+            {
+              "sha": "39a350b",
+              "author": "Alex Notov",
+              "date": "2026-05-19T18:32:24Z",
+              "message": "Merge pull request #601 from anthropics/devsec/pin-actions"
+            },
+            {
+              "sha": "d4a1fb5",
+              "author": "Alex Notov",
+              "date": "2026-05-19T18:32:21Z",
+              "message": "Merge pull request #602 from anthropics/devsec/pin-pre-commit"
+            },
+            {
+              "sha": "2eed173",
+              "author": "Lance Martin",
+              "date": "2026-05-19T13:49:46Z",
+              "message": "Merge pull request #643 from anthropics/rlm/scrub-cma-notebooks"
+            },
+            {
+              "sha": "01b041a",
+              "author": "Lance Martin",
+              "date": "2026-05-19T13:40:31Z",
+              "message": "refactor(self_hosted_sandboxes): rename private-sandbox \u2192 self-hosted-sandbox in artifacts and titles"
+            },
+            {
+              "sha": "1a4f78a",
+              "author": "Michael Cohen",
+              "date": "2026-05-19T07:51:49Z",
+              "message": "Merge pull request #640 from anthropics/rlm/private-sandbox-updates"
+            },
+            {
+              "sha": "74edd9e",
+              "author": "Mo Eseifan",
+              "date": "2026-05-19T05:55:37Z",
+              "message": "refactor(self_hosted_sandboxes): use published SDK releases; fix worker API usage"
+            },
+            {
+              "sha": "3c26fa8",
+              "author": "Lance Martin",
+              "date": "2026-05-19T04:44:09Z",
+              "message": "fix(self_hosted_sandboxes): address review \u2014 scrub staging/internal refs, tighten exception handling"
+            },
+            {
+              "sha": "67aadb7",
+              "author": "Lance Martin",
+              "date": "2026-05-19T04:40:30Z",
+              "message": "refactor(self_hosted_sandboxes): drop tool demos, rename privatesandbox* \u2192 self_hosted_sandbox*"
+            },
+            {
+              "sha": "7d1dc7d",
+              "author": "Lance Martin",
+              "date": "2026-05-19T04:21:55Z",
+              "message": "feat(managed_agents): self-hosted sandbox worker templates"
+            },
+            {
+              "sha": "a102bbe",
+              "author": "Lance Martin",
+              "date": "2026-05-18T21:33:14Z",
+              "message": "Merge pull request #614 from anthropics/lance/managed-agents-slack"
+            },
+            {
+              "sha": "b5b727b",
+              "author": "Lance Martin",
+              "date": "2026-05-13T21:40:05Z",
+              "message": "Merge pull request #607 from anthropics/lance/managed-agents-linear"
+            },
+            {
+              "sha": "9644291",
+              "author": "Lance Martin",
+              "date": "2026-05-13T15:45:31Z",
+              "message": "feat(managed_agents): Linear stateless webhook bridge template"
+            },
+            {
+              "sha": "e7b800d",
+              "author": "Lance Martin",
+              "date": "2026-05-13T15:52:01Z",
+              "message": "Merge pull request #617 from anthropics/lance/managed-agents-cma-mcp"
+            },
+            {
+              "sha": "a090206",
+              "author": "Lance Martin",
+              "date": "2026-05-13T15:45:31Z",
+              "message": "feat(managed_agents): CMA Sessions API as an MCP server (stdio + HTTP)"
+            },
+            {
+              "sha": "103cc79",
+              "author": "Lance Martin",
+              "date": "2026-05-10T23:37:04Z",
+              "message": "feat(managed_agents): add Slack webhook bridge template"
+            },
+            {
+              "sha": "3f8bf35",
+              "author": "markn",
+              "date": "2026-05-08T16:28:35Z",
+              "message": "Merge pull request #606 from anthropics/mnowicki/cma-category-tag"
+            },
+            {
+              "sha": "c8b30f3",
+              "author": "mnowicki",
+              "date": "2026-05-08T16:16:43Z",
+              "message": "feat(schema): add Claude Managed Agents to registry category enum"
+            },
+            {
+              "sha": "4f1bc38",
+              "author": "mnowicki",
+              "date": "2026-05-08T15:10:34Z",
+              "message": "feat(registry): retag managed_agents notebooks with Claude Managed Agents category"
+            },
+            {
+              "sha": "9c9dbc1",
+              "author": "jportner",
+              "date": "2026-05-06T18:36:10Z",
+              "message": "Pin pre-commit hooks to commit SHAs"
+            },
+            {
+              "sha": "93a262f",
+              "author": "markn",
+              "date": "2026-05-06T18:34:45Z",
+              "message": "Merge pull request #600 from anthropics/mnowicki/managed-agents-render-fixes"
+            },
+            {
+              "sha": "706a0b5",
+              "author": "jportner",
+              "date": "2026-05-06T18:34:22Z",
+              "message": "Pin GitHub Actions to commit SHAs"
+            },
+            {
+              "sha": "250701e",
+              "author": "mnowicki",
+              "date": "2026-05-06T18:11:58Z",
+              "message": "fix(managed_agents): render outputs on docs site, retitle multiagent"
+            },
+            {
+              "sha": "d28edf1",
+              "author": "markn",
+              "date": "2026-05-06T16:00:32Z",
+              "message": "Merge pull request #599 from anthropics/mnowicki/managed-agents-multiagent-outcomes"
+            },
+            {
+              "sha": "0c0645a",
+              "author": "mnowicki",
+              "date": "2026-05-06T15:11:32Z",
+              "message": "feat(managed_agents): add multiagent and outcomes cookbooks"
+            },
+            {
+              "sha": "876d099",
+              "author": "Pedram Navid",
+              "date": "2026-05-05T05:01:57Z",
+              "message": "feat(claude_agent_sdk): add vulnerability detection agent cookbook (#595)"
+            },
+            {
+              "sha": "33424c3",
+              "author": "gaganb-ant",
+              "date": "2026-04-27T21:00:00Z",
+              "message": "Merge pull request #573 from anthropics/claude/copy-memory-cookbook-pr-ZRx6N"
+            },
+            {
+              "sha": "869f7e7",
+              "author": "Gagan Bhat",
+              "date": "2026-04-25T22:49:49Z",
+              "message": "fix(managed_agents): round 5 of memory cookbook review feedback"
+            },
+            {
+              "sha": "293bd2a",
+              "author": "Gagan Bhat",
+              "date": "2026-04-25T22:03:06Z",
+              "message": "fix(managed_agents): address remaining memory cookbook review items"
+            },
+            {
+              "sha": "fd673f8",
+              "author": "Claude",
+              "date": "2026-04-25T01:50:16Z",
+              "message": "fix(managed_agents): pin agent version in combine-stores snippet too"
+            },
+            {
+              "sha": "5343894",
+              "author": "Claude",
+              "date": "2026-04-25T01:22:03Z",
+              "message": "fix(managed_agents): pin agent version on sessions.create in memory cookbook"
+            },
+            {
+              "sha": "6c32b29",
+              "author": "Claude",
+              "date": "2026-04-25T01:16:18Z",
+              "message": "fix(managed_agents): round 3 of memory cookbook review feedback"
+            },
+            {
+              "sha": "892f846",
+              "author": "Claude",
+              "date": "2026-04-25T01:10:44Z",
+              "message": "fix(managed_agents): align memory cookbook with CMA series conventions"
+            },
+            {
+              "sha": "1016f8f",
+              "author": "Claude",
+              "date": "2026-04-25T00:41:28Z",
+              "message": "docs(managed_agents): address review feedback on memory cookbook"
+            },
+            {
+              "sha": "3e44f8d",
+              "author": "Claude",
+              "date": "2026-04-25T00:08:56Z",
+              "message": "feat(managed_agents): add memory store cookbook"
+            },
+            {
+              "sha": "753ddfe",
+              "author": "gaganb-ant",
+              "date": "2026-04-11T00:33:35Z",
+              "message": "Merge pull request #526 from anthropics/sre-incident-response-agent-fixes"
+            },
+            {
+              "sha": "355d201",
+              "author": "Claude",
+              "date": "2026-04-11T00:12:21Z",
+              "message": "chore(registry): bump SRE incident responder date to 2026-04-10"
+            },
+            {
+              "sha": "2aae611",
+              "author": "Claude",
+              "date": "2026-04-11T00:09:44Z",
+              "message": "fix(managed_agents): add missing checkout-svc.log fixture for SRE cookbook"
+            },
+            {
+              "sha": "11be135",
+              "author": "Claude",
+              "date": "2026-04-10T23:46:27Z",
+              "message": "fix(managed_agents): SRE registry summary + use raw URL for console image"
+            },
+            {
+              "sha": "b96dc04",
+              "author": "markn",
+              "date": "2026-04-09T01:57:10Z",
+              "message": "Merge pull request #516 from anthropics/mnowicki/cma-versioning-header-fix"
+            },
+            {
+              "sha": "9164000",
+              "author": "mnowicki",
+              "date": "2026-04-09T01:53:05Z",
+              "message": "Print 'v1 results:' header before score loop"
+            },
+            {
+              "sha": "8f6e61a",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T22:41:01Z",
+              "message": "Merge pull request #511 from anthropics/charmaine/fix-managed-agents-mdx-formatting"
+            },
+            {
+              "sha": "370c1f5",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T22:38:11Z",
+              "message": "fix(registry): correct SRE incident responder published date to 2026-04-08"
+            },
+            {
+              "sha": "65da848",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T22:07:08Z",
+              "message": "fix(managed_agents): address review \u2014 blockquotes, source normalization"
+            },
+            {
+              "sha": "09b8972",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T21:58:24Z",
+              "message": "fix(managed_agents): unwrap markdown paragraphs for MDX rendering"
+            },
+            {
+              "sha": "a07d43d",
+              "author": "Pedram Navid",
+              "date": "2026-04-08T18:01:51Z",
+              "message": "fix(managed_agents): self-close <img> tags so MDX build doesn't fail (#509)"
+            },
+            {
+              "sha": "fa27d43",
+              "author": "Pedram Navid",
+              "date": "2026-04-08T17:52:57Z",
+              "message": "feat(managed_agents): add Claude Managed Agents cookbooks (#508)"
+            },
+            {
+              "sha": "89e3293",
+              "author": "Jannet Park",
+              "date": "2026-04-07T17:23:07Z",
+              "message": "Update registry.yaml (#506)"
+            },
+            {
+              "sha": "ec01d0f",
+              "author": "Pedram Navid",
+              "date": "2026-04-07T16:17:59Z",
+              "message": "feat(tool_use): add threat intelligence enrichment agent cookbook (#496)"
+            },
+            {
+              "sha": "ca0dd33",
+              "author": "Qing Wang",
+              "date": "2026-04-01T04:53:34Z",
+              "message": "Merge pull request #480 from anthropics/qing/agent-sdk-session-browser"
+            },
+            {
+              "sha": "a5a6b21",
+              "author": "Isabella He",
+              "date": "2026-03-31T00:17:34Z",
+              "message": "Merge pull request #484 from anthropics/isabella/unwrap-blockquote-callouts"
+            },
+            {
+              "sha": "2fcb7b4",
+              "author": "Isabella He",
+              "date": "2026-03-31T00:11:46Z",
+              "message": "fix(tool_use): unwrap blockquote callouts in context engineering notebook"
+            },
+            {
+              "sha": "50871d8",
+              "author": "Isabella He",
+              "date": "2026-03-31T00:02:20Z",
+              "message": "Merge pull request #483 from anthropics/isabella/fix-context-engineering-newlines"
+            },
+            {
+              "sha": "acbcebd",
+              "author": "Isabella He",
+              "date": "2026-03-30T23:59:28Z",
+              "message": "fix(tool_use): unwrap hard-wrapped paragraphs in context engineering notebook"
+            },
+            {
+              "sha": "ee3dfe1",
+              "author": "Pedram Navid",
+              "date": "2026-03-30T22:25:05Z",
+              "message": "feat(tool_use): add context engineering strategies cookbook (#481)"
+            },
+            {
+              "sha": "67874c1",
+              "author": "Qing Wang",
+              "date": "2026-03-30T22:20:21Z",
+              "message": "address review: import SDKSessionInfo, explicit raise, return type, cwd note"
+            },
+            {
+              "sha": "158d64c",
+              "author": "Qing Wang",
+              "date": "2026-03-30T19:02:34Z",
+              "message": "feat(agent-sdk): add session browser cookbook"
+            },
+            {
+              "sha": "44f96bf",
+              "author": "Montana Low",
+              "date": "2026-03-27T20:02:55Z",
+              "message": "Merge pull request #463 from anthropics/montana/knowledge-graph-cookbook"
+            },
+            {
+              "sha": "ef99c70",
+              "author": "Montana Low",
+              "date": "2026-03-25T19:28:16Z",
+              "message": "chore(knowledge_graph): regenerate notebook outputs with structured outputs"
+            },
+            {
+              "sha": "5b1c896",
+              "author": "Montana Low",
+              "date": "2026-03-25T17:29:44Z",
+              "message": "feat(knowledge_graph): migrate tool_choice to structured outputs, fix source_docs init"
+            },
+            {
+              "sha": "0b1636d",
+              "author": "Montana Low",
+              "date": "2026-03-25T17:29:35Z",
+              "message": "chore: bump anthropic SDK to >=0.77.0 for structured outputs"
+            },
+            {
+              "sha": "ea8eaf6",
+              "author": "Montana Low",
+              "date": "2026-03-24T01:25:46Z",
+              "message": "fix(knowledge_graph): rename apollo_11 var, move caveat pre-resolution, add viz prose"
+            },
+            {
+              "sha": "779ffe0",
+              "author": "Montana Low",
+              "date": "2026-03-24T01:16:57Z",
+              "message": "fix(knowledge_graph): JSON-serializable source_docs, dict[str, Any] return type"
+            },
+            {
+              "sha": "8586284",
+              "author": "Montana Low",
+              "date": "2026-03-24T01:03:25Z",
+              "message": "fix(knowledge_graph): defer alias_map load to main(), guard text block and empty corpus"
+            },
+            {
+              "sha": "e45060b",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:53:37Z",
+              "message": "fix(knowledge_graph): extend alias_map for resolver canonical forms, try/except on resolve"
+            },
+            {
+              "sha": "3010a8b",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:45:56Z",
+              "message": "fix(knowledge_graph): shared alias_map.json, URL-encode titles, wrap extract in try/except"
+            },
+            {
+              "sha": "14ef4cd",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:23:15Z",
+              "message": "fix(knowledge_graph): sync alias map, raw-vs-resolved scoring, try/except on extraction"
+            },
+            {
+              "sha": "57d1391",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:08:29Z",
+              "message": "fix(knowledge_graph): frontier-only BFS, markdown context for eval and resolver"
+            },
+            {
+              "sha": "0f7aba0",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:57:24Z",
+              "message": "fix(knowledge_graph): canon() symmetry, BFS snapshot, guard empty corpus"
+            },
+            {
+              "sha": "02a4a79",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:40:24Z",
+              "message": "fix(knowledge_graph): explicit requests dep, robust gold path, type annotation"
+            },
+            {
+              "sha": "d9c4365",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:29:42Z",
+              "message": "fix(knowledge_graph): %%capture, tool_output helper, problem-first intro"
+            },
+            {
+              "sha": "c8733db",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:21:03Z",
+              "message": "fix(knowledge_graph): address review feedback"
+            },
+            {
+              "sha": "cd217eb",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:10:33Z",
+              "message": "feat(capabilities): add knowledge graph construction guide"
+            },
+            {
+              "sha": "6d8146d",
+              "author": "Pedram Navid",
+              "date": "2026-03-18T19:00:48Z",
+              "message": "feat(claude_agent_sdk): add OpenAI migration guide + SRE README + minor sync (#449)"
+            },
+            {
+              "sha": "410d60f",
+              "author": "Allen Zhou",
+              "date": "2026-03-10T00:27:01Z",
+              "message": "remove 404ing link (#434)"
+            },
+            {
+              "sha": "5d2b123",
+              "author": "DT",
+              "date": "2026-03-05T06:57:23Z",
+              "message": "Fix(contextual-embeddings): prepend context to chunk instead of appending. (#416)"
+            },
+            {
+              "sha": "d332ded",
+              "author": "rodrigo-olivares",
+              "date": "2026-03-03T06:24:47Z",
+              "message": "docs(registry): add rodrigo-olivares as co-author on agent SDK cookbooks (#398)"
+            },
+            {
+              "sha": "0e8a6bf",
+              "author": "benlehrburger-ant",
+              "date": "2026-02-25T17:23:31Z",
+              "message": "fix: update relative paths to absolute GitHub URLs for platform.claude.com (#395)"
+            },
+            {
+              "sha": "112611b",
+              "author": "Pedram Navid",
+              "date": "2026-02-24T23:55:24Z",
+              "message": "Update registry.yaml (#393)"
+            },
+            {
+              "sha": "88a7399",
+              "author": "Pedram Navid",
+              "date": "2026-02-24T18:18:48Z",
+              "message": "docs: add site reliability agent to registry.yaml (#392)"
+            },
+            {
+              "sha": "80b621a",
+              "author": "Pedram Navid",
+              "date": "2026-02-24T17:55:24Z",
+              "message": "docs(claude_agent_sdk): add site reliability agent cookbook (#391)"
+            },
+            {
+              "sha": "419ce35",
+              "author": "Pedram Navid",
+              "date": "2026-02-20T16:39:14Z",
+              "message": "docs(misc): update prompt caching cookbook with automatic caching (#387)"
+            },
+            {
+              "sha": "944b94a",
+              "author": "Pedram Navid",
+              "date": "2026-02-17T18:50:10Z",
+              "message": "docs: update all model references from Claude 4.5 to Claude 4.6 (#375)"
+            },
+            {
+              "sha": "7cb72a9",
+              "author": "Pedram Navid",
+              "date": "2026-02-05T18:58:25Z",
+              "message": "docs(tool_use): add Opus 4.6 server-side compaction guidance to context compaction cookbook (#369)"
+            },
+            {
+              "sha": "ce4c093",
+              "author": "Joe Shamon",
+              "date": "2026-01-30T23:38:27Z",
+              "message": "Merge pull request #343 from anthropics/feature/code-compaction-cookbook"
+            },
+            {
+              "sha": "968fc16",
+              "author": "nielskaspers",
+              "date": "2026-01-27T19:17:28Z",
+              "message": "docs: fix broken Google Sheets link in classification evaluation README (#359)"
+            },
+            {
+              "sha": "2f77ae8",
+              "author": "Joe Shamon",
+              "date": "2026-01-16T21:30:30Z",
+              "message": "Implement feature X to enhance user experience and optimize performance"
+            },
+            {
+              "sha": "d09f2ff",
+              "author": "Joe Shamon",
+              "date": "2026-01-16T20:53:37Z",
+              "message": "fix: address additional PR review feedback"
+            },
+            {
+              "sha": "bc367bd",
+              "author": "Joe Shamon",
+              "date": "2026-01-16T19:59:29Z",
+              "message": "merge: resolve conflict with main in registry.yaml"
+            },
+            {
+              "sha": "0f0a8c0",
+              "author": "Joe Shamon",
+              "date": "2026-01-16T19:58:14Z",
+              "message": "added description of instant compact"
+            },
+            {
+              "sha": "968ce9b",
+              "author": "Joe Shamon",
+              "date": "2026-01-16T19:56:41Z",
+              "message": "fix: address PR review feedback for session memory compaction cookbook"
+            },
+            {
+              "sha": "fc4bc64",
+              "author": "Joe Shamon",
+              "date": "2026-01-12T23:12:33Z",
+              "message": "Merge pull request #348 from anthropics/feature/compaction-cache-optimization"
+            },
+            {
+              "sha": "08b65a1",
+              "author": "Joe Shamon",
+              "date": "2026-01-12T23:10:26Z",
+              "message": "Slightly tweaked notebook to improve flow"
+            },
+            {
+              "sha": "c7960d2",
+              "author": "Joe Shamon",
+              "date": "2026-01-12T02:30:01Z",
+              "message": "revert: remove accidental metadata changes to prompt_caching.ipynb"
+            },
+            {
+              "sha": "6f8ab83",
+              "author": "Joe Shamon",
+              "date": "2026-01-12T02:23:31Z",
+              "message": "refactor: streamline compaction process by integrating session memory prompt directly"
+            },
+            {
+              "sha": "574b8e8",
+              "author": "Joe Shamon",
+              "date": "2026-01-12T02:19:16Z",
+              "message": "Refactor code structure for improved readability and maintainability"
+            },
+            {
+              "sha": "13cdc20",
+              "author": "Joe Shamon",
+              "date": "2026-01-11T21:25:51Z",
+              "message": "feat: optimize prompt caching by using same system prompt for compaction"
+            },
+            {
+              "sha": "5f52ba8",
+              "author": "Joe Shamon",
+              "date": "2026-01-10T03:19:55Z",
+              "message": "finished compaction cookbook"
+            },
+            {
+              "sha": "e00b3c7",
+              "author": "Joe Shamon",
+              "date": "2026-01-09T04:55:45Z",
+              "message": "Refactor code structure for improved readability and maintainability"
+            },
+            {
+              "sha": "dd961e4",
+              "author": "Pedram Navid",
+              "date": "2026-01-08T22:53:48Z",
+              "message": "style: convert registry.yaml titles to sentence case (#344)"
+            },
+            {
+              "sha": "0b8873e",
+              "author": "Joe Shamon",
+              "date": "2026-01-08T06:14:45Z",
+              "message": "Refactor code structure for improved readability and maintainability"
+            }
+          ]
+        },
+        {
+          "name": "get_issues_summary",
+          "result": {
+            "error": "404 Client Error: Not Found for url: https://api.github.com/repos/anthropicsclaude-cookbooks/issues?state=all&since=2025-11-25T20%3A58%3A22.498829%2B00%3A00&per_page=100"
+          }
+        },
+        {
+          "name": "get_recent_prs",
+          "result": [
+            {
+              "number": 662,
+              "title": "ci: migrate claude-code-action workflows to Workload Identity Federation",
+              "author": "zenexer-ant",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-23T08:40:42Z",
+              "updated_at": "2026-05-24T20:51:13Z"
+            },
+            {
+              "number": 663,
+              "title": "docs(readme): remove trailing slash from Wikipedia link",
+              "author": "oneagency888-crypto",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-23T18:15:08Z",
+              "updated_at": "2026-05-24T12:27:12Z"
+            },
+            {
+              "number": 664,
+              "title": "Fix wrong variable in Example 5 of extracting_structured_json.ipynb",
+              "author": "Zeffut",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-23T21:31:57Z",
+              "updated_at": "2026-05-23T21:32:11Z"
+            },
+            {
+              "number": 547,
+              "title": "feat(skills): add Example 4 \u2014 composing skills for regulated domains",
+              "author": "michaelcutajar1995",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-16T11:17:26Z",
+              "updated_at": "2026-05-23T13:55:08Z"
+            },
+            {
+              "number": 661,
+              "title": "fix(classification): drop assistant prefill + stop_sequences (#620)",
+              "author": "Zeffut",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-23T00:03:12Z",
+              "updated_at": "2026-05-23T00:04:46Z"
+            },
+            {
+              "number": 659,
+              "title": "Fix: remove trailing slash from Wikipedia notebook URL",
+              "author": "aberlay-research",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-22T13:34:25Z",
+              "updated_at": "2026-05-22T13:34:25Z"
+            },
+            {
+              "number": 657,
+              "title": "feat(tool_use): add bounded agent loops guide",
+              "author": "ikuzuki",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-22T12:57:03Z",
+              "updated_at": "2026-05-22T13:27:54Z"
+            },
+            {
+              "number": 658,
+              "title": "Add: Notion visual dispatch board for Claude agents (agency-os pattern)",
+              "author": "ratamaha-git",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-22T13:18:59Z",
+              "updated_at": "2026-05-22T13:18:59Z"
+            },
+            {
+              "number": 655,
+              "title": "hosting: Tier 3 \u2014 Kubernetes (pod-per-session + egress lockdown)",
+              "author": "anav-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-22T03:25:18Z",
+              "updated_at": "2026-05-22T04:59:39Z"
+            },
+            {
+              "number": 654,
+              "title": "docs(claude_agent_sdk): fix broken platform.claude.ai links",
+              "author": "aryanmotgi",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-22T01:58:34Z",
+              "updated_at": "2026-05-22T01:58:34Z"
+            },
+            {
+              "number": 652,
+              "title": "docs(capabilities): fix \"Pre-requisities\" typo in 4 evaluation READMEs",
+              "author": "devteamaegis",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-21T22:23:13Z",
+              "updated_at": "2026-05-21T22:23:13Z"
+            },
+            {
+              "number": 649,
+              "title": "feat(managed_agents): add BoxLite self-hosted sandbox variant",
+              "author": "DorianZheng",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-21T11:22:40Z",
+              "updated_at": "2026-05-21T11:22:40Z"
+            },
+            {
+              "number": 528,
+              "title": "feat(cookbook): add instruction dilution eval notebook",
+              "author": "JO-HEEJIN",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-12T06:27:25Z",
+              "updated_at": "2026-05-21T08:18:37Z"
+            },
+            {
+              "number": 638,
+              "title": "fix(summarization): drop assistant prefill, unsupported on claude-sonnet-4-6",
+              "author": "minglong51",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-05-18T16:44:20Z",
+              "updated_at": "2026-05-21T06:53:22Z"
+            },
+            {
+              "number": 647,
+              "title": "feat(third_party): add Future AGI observability cookbook",
+              "author": "SuhaniNagpal7",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-05-21T03:58:29Z",
+              "updated_at": "2026-05-21T03:59:57Z"
+            },
+            {
+              "number": 630,
+              "title": "docs: add clone instructions to skills introduction notebook",
+              "author": "yahyasaqban-lab",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-17T20:03:01Z",
+              "updated_at": "2026-05-20T21:13:37Z"
+            },
+            {
+              "number": 629,
+              "title": "fix: remove deprecated assistant message prefill from summarization cookbook",
+              "author": "yahyasaqban-lab",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-17T19:58:21Z",
+              "updated_at": "2026-05-20T21:12:52Z"
+            },
+            {
+              "number": 623,
+              "title": "feat(misc): add multimodal prompt injection defense cookbook",
+              "author": "francose",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-14T02:25:57Z",
+              "updated_at": "2026-05-20T01:48:22Z"
+            },
+            {
+              "number": 631,
+              "title": "feat(misc): add LLM output security scanner + multimodal injection follow-ups",
+              "author": "francose",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-17T20:08:23Z",
+              "updated_at": "2026-05-20T01:47:50Z"
+            },
+            {
+              "number": 646,
+              "title": "Add custom agent configuration template and improve documentation",
+              "author": "shaboooooozy1",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-19T21:37:23Z",
+              "updated_at": "2026-05-19T21:37:23Z"
+            },
+            {
+              "number": 645,
+              "title": "feat(claude_agent_sdk): Multi-agent development workflow with Claude Code",
+              "author": "kartikganesh",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-19T20:07:22Z",
+              "updated_at": "2026-05-19T20:07:22Z"
+            },
+            {
+              "number": 602,
+              "title": "Pin pre-commit hooks to commit SHAs",
+              "author": "jportner-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-06T18:36:13Z",
+              "updated_at": "2026-05-19T18:32:41Z"
+            },
+            {
+              "number": 601,
+              "title": "Pin GitHub Actions to commit SHAs",
+              "author": "jportner-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-06T18:34:24Z",
+              "updated_at": "2026-05-19T18:32:38Z"
+            },
+            {
+              "number": 644,
+              "title": "Add RAG with local docs and automated PR review notebooks",
+              "author": "pintaste",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-19T18:29:30Z",
+              "updated_at": "2026-05-19T18:29:30Z"
+            },
+            {
+              "number": 643,
+              "title": "refactor(self_hosted_sandboxes): rename private-sandbox \u2192 self-hosted-sandbox",
+              "author": "rlancemartin",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-19T13:40:45Z",
+              "updated_at": "2026-05-19T13:49:48Z"
+            },
+            {
+              "number": 642,
+              "title": "fix(managed_agents/linear): harden .linear-tokens.json to mode 0o600",
+              "author": "JAE0Y2N",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-19T12:53:01Z",
+              "updated_at": "2026-05-19T13:25:02Z"
+            },
+            {
+              "number": 639,
+              "title": "docs: fix subject-verb agreement in README",
+              "author": "MackDing",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-19T02:42:40Z",
+              "updated_at": "2026-05-19T09:56:26Z"
+            },
+            {
+              "number": 640,
+              "title": "feat(managed_agents): sandbox worker templates",
+              "author": "rlancemartin",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-19T04:22:26Z",
+              "updated_at": "2026-05-19T07:51:50Z"
+            },
+            {
+              "number": 641,
+              "title": "docs(third_party): add TokRepo Claude Code recipe",
+              "author": "henu-wang",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-19T04:59:56Z",
+              "updated_at": "2026-05-19T04:59:56Z"
+            },
+            {
+              "number": 614,
+              "title": "feat(managed_agents): Slack stateless webhook bridge template",
+              "author": "rlancemartin",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-10T23:54:15Z",
+              "updated_at": "2026-05-18T21:33:15Z"
+            },
+            {
+              "number": 636,
+              "title": "fix(docs): update stale repo URLs from anthropic-cookbook to claude-cookbooks",
+              "author": "kartikganesh",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-18T01:06:39Z",
+              "updated_at": "2026-05-18T01:06:39Z"
+            },
+            {
+              "number": 635,
+              "title": "fix(misc): fix typos and outdated model ID in citations notebook",
+              "author": "kartikganesh",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-18T01:04:54Z",
+              "updated_at": "2026-05-18T01:04:54Z"
+            },
+            {
+              "number": 634,
+              "title": "feat(patterns): defending tool-using agents against prompt injection",
+              "author": "kartikganesh",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-18T00:56:39Z",
+              "updated_at": "2026-05-18T00:56:39Z"
+            },
+            {
+              "number": 633,
+              "title": "feat(patterns): add human-in-the-loop approval patterns",
+              "author": "kartikganesh",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-18T00:28:18Z",
+              "updated_at": "2026-05-18T00:28:18Z"
+            },
+            {
+              "number": 632,
+              "title": "docs: add authors section to README",
+              "author": "aidavidcohen-hub",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-17T21:52:51Z",
+              "updated_at": "2026-05-17T21:52:51Z"
+            },
+            {
+              "number": 627,
+              "title": "feat(patterns/agents): sandboxed tool agent with per-tool credential isolation",
+              "author": "TanishkaMarrott",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-16T08:15:30Z",
+              "updated_at": "2026-05-16T08:15:30Z"
+            },
+            {
+              "number": 589,
+              "title": "feat(patterns/agents): multi-agent quorum with parallel deliberation and majority-vote enforcement",
+              "author": "TanishkaMarrott",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-02T18:48:27Z",
+              "updated_at": "2026-05-16T08:08:03Z"
+            },
+            {
+              "number": 588,
+              "title": "docs: fix three typos in cookbook examples",
+              "author": "TanishkaMarrott",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-02T14:02:56Z",
+              "updated_at": "2026-05-16T08:08:03Z"
+            },
+            {
+              "number": 626,
+              "title": "[Security]: Harden CMA-MCP cookbook \u2014 info disclosure, input validation, rate limiting, container security",
+              "author": "leonardcosta-hub",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-16T00:45:21Z",
+              "updated_at": "2026-05-16T00:45:21Z"
+            },
+            {
+              "number": 624,
+              "title": "docs(rag): fix \"enviroment\" typo in evaluation README",
+              "author": "killertcell428",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-15T09:02:27Z",
+              "updated_at": "2026-05-15T09:02:27Z"
+            },
+            {
+              "number": 545,
+              "title": "chore(deps): bump langsmith from 0.4.47 to 0.7.31",
+              "author": "dependabot[bot]",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-16T02:46:57Z",
+              "updated_at": "2026-05-13T22:26:23Z"
+            },
+            {
+              "number": 622,
+              "title": "chore(deps): bump langsmith from 0.4.47 to 0.8.0",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-13T22:26:17Z",
+              "updated_at": "2026-05-13T22:26:17Z"
+            },
+            {
+              "number": 607,
+              "title": "feat(managed_agents): Linear stateless webhook bridge template",
+              "author": "rlancemartin",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-08T16:28:06Z",
+              "updated_at": "2026-05-13T21:40:05Z"
+            },
+            {
+              "number": 617,
+              "title": "feat(managed_agents): CMA Sessions API as an MCP server (stdio + HTTP)",
+              "author": "rlancemartin",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-11T21:27:39Z",
+              "updated_at": "2026-05-13T15:52:02Z"
+            },
+            {
+              "number": 615,
+              "title": "feat(managed_agents): general CMA bridge on Cloudflare Workers",
+              "author": "rlancemartin",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-11T04:06:14Z",
+              "updated_at": "2026-05-13T15:48:32Z"
+            },
+            {
+              "number": 621,
+              "title": "Replace VectorDB pickle caches with JSON",
+              "author": "armorer-labs",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-13T03:18:24Z",
+              "updated_at": "2026-05-13T03:18:24Z"
+            },
+            {
+              "number": 606,
+              "title": "feat(registry): retag managed_agents notebooks with Claude Managed Agents category",
+              "author": "markn-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-08T15:10:38Z",
+              "updated_at": "2026-05-12T14:44:44Z"
+            },
+            {
+              "number": 618,
+              "title": "chore(deps): bump urllib3 from 2.5.0 to 2.7.0",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-12T14:42:33Z",
+              "updated_at": "2026-05-12T14:42:34Z"
+            },
+            {
+              "number": 616,
+              "title": "docs: add clone prerequisite for skills intro notebook",
+              "author": "qianzhu18",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-11T10:17:55Z",
+              "updated_at": "2026-05-11T10:17:55Z"
+            },
+            {
+              "number": 613,
+              "title": "feat(third_party): add Ejentum anti-deception harness cookbook",
+              "author": "ejentum",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-10T12:34:12Z",
+              "updated_at": "2026-05-10T21:52:44Z"
+            },
+            {
+              "number": 529,
+              "title": "feat(misc): Social Media Intelligence with XPOZ MCP",
+              "author": "oferw-xpz",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-13T08:01:51Z",
+              "updated_at": "2026-05-10T12:11:57Z"
+            },
+            {
+              "number": 611,
+              "title": "feat(patterns/agents): cross-database CVE verification agent",
+              "author": "RipperMercs",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-09T20:54:27Z",
+              "updated_at": "2026-05-09T20:54:27Z"
+            },
+            {
+              "number": 513,
+              "title": "chore(deps): bump langchain-core from 1.1.0 to 1.2.28",
+              "author": "dependabot[bot]",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-08T23:23:35Z",
+              "updated_at": "2026-05-08T23:12:01Z"
+            },
+            {
+              "number": 609,
+              "title": "chore(deps): bump langchain-core from 1.1.0 to 1.3.3",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-08T23:11:55Z",
+              "updated_at": "2026-05-08T23:11:55Z"
+            },
+            {
+              "number": 470,
+              "title": "Add HDP notebook: human delegation provenance for Claude agents",
+              "author": "asiridalugoda",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-03-26T06:54:34Z",
+              "updated_at": "2026-05-08T08:43:26Z"
+            },
+            {
+              "number": 605,
+              "title": "Add example: trading intent parser with tool calling and safety valid\u2026",
+              "author": "ShreeshaAK",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-07T09:13:55Z",
+              "updated_at": "2026-05-07T09:13:55Z"
+            },
+            {
+              "number": 604,
+              "title": "refactor(misc): fix typo and remove duplicate line",
+              "author": "maakcode",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-06T22:35:33Z",
+              "updated_at": "2026-05-06T22:35:33Z"
+            },
+            {
+              "number": 603,
+              "title": "chore(deps): bump mistune from 3.1.4 to 3.2.1",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-06T21:16:24Z",
+              "updated_at": "2026-05-06T21:16:25Z"
+            },
+            {
+              "number": 600,
+              "title": "fix(managed_agents): render outputs on docs site, retitle multiagent",
+              "author": "markn-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-06T18:15:56Z",
+              "updated_at": "2026-05-06T18:34:46Z"
+            },
+            {
+              "number": 599,
+              "title": "feat(managed_agents): add multiagent and outcomes cookbooks",
+              "author": "markn-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-06T15:12:43Z",
+              "updated_at": "2026-05-06T16:00:50Z"
+            },
+            {
+              "number": 598,
+              "title": "chore(deps): bump jupyter-server from 2.17.0 to 2.18.0",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-06T08:48:22Z",
+              "updated_at": "2026-05-06T08:48:22Z"
+            },
+            {
+              "number": 338,
+              "title": "docs: update CLAUDE.md with comprehensive codebase documentation",
+              "author": "dofaromg",
+              "state": "open",
+              "merged": false,
+              "created_at": "2025-12-30T07:50:38Z",
+              "updated_at": "2026-05-06T01:26:11Z"
+            },
+            {
+              "number": 584,
+              "title": "chore(deps): bump notebook from 7.5.0 to 7.5.6",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-30T18:01:29Z",
+              "updated_at": "2026-05-05T05:03:58Z"
+            },
+            {
+              "number": 525,
+              "title": "chore(deps): bump uv from 0.9.18 to 0.11.6",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-10T19:48:39Z",
+              "updated_at": "2026-05-05T05:03:45Z"
+            },
+            {
+              "number": 569,
+              "title": "chore(deps): bump python-dotenv from 1.2.1 to 1.2.2",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-21T22:52:36Z",
+              "updated_at": "2026-05-05T05:03:37Z"
+            },
+            {
+              "number": 488,
+              "title": "chore(deps): bump aiohttp from 3.13.2 to 3.13.4",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-01T22:02:49Z",
+              "updated_at": "2026-05-05T05:02:08Z"
+            },
+            {
+              "number": 487,
+              "title": "chore(deps): bump anthropic from 0.86.0 to 0.87.0",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-01T21:21:10Z",
+              "updated_at": "2026-05-05T05:02:07Z"
+            },
+            {
+              "number": 479,
+              "title": "chore(deps): bump pygments from 2.19.2 to 2.20.0",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-03-30T20:31:52Z",
+              "updated_at": "2026-05-05T05:02:05Z"
+            },
+            {
+              "number": 475,
+              "title": "chore(deps): bump requests from 2.32.5 to 2.33.0",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-03-27T20:04:07Z",
+              "updated_at": "2026-05-05T05:02:05Z"
+            },
+            {
+              "number": 451,
+              "title": "chore(deps): bump orjson from 3.11.4 to 3.11.6",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-03-18T19:02:27Z",
+              "updated_at": "2026-05-05T05:02:04Z"
+            },
+            {
+              "number": 450,
+              "title": "chore(deps): bump tornado from 6.5.2 to 6.5.5",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-03-18T19:02:09Z",
+              "updated_at": "2026-05-05T05:02:02Z"
+            },
+            {
+              "number": 595,
+              "title": "feat(claude_agent_sdk): add vulnerability detection agent cookbook",
+              "author": "PedramNavid",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-05-04T20:49:38Z",
+              "updated_at": "2026-05-05T05:01:57Z"
+            },
+            {
+              "number": 597,
+              "title": "Add optional Shipgate scan for customer service tool-use cookbook",
+              "author": "pengfei-threemoonslab",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-05T04:39:51Z",
+              "updated_at": "2026-05-05T04:39:51Z"
+            },
+            {
+              "number": 592,
+              "title": "feat(managed_agents): add callable_agents and define_outcome cookbooks",
+              "author": "markn-ant",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-05-03T19:50:19Z",
+              "updated_at": "2026-05-03T19:55:54Z"
+            },
+            {
+              "number": 591,
+              "title": "Add x402 payment agent notebook",
+              "author": "EmperorMew",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-03T15:30:42Z",
+              "updated_at": "2026-05-03T15:30:42Z"
+            },
+            {
+              "number": 590,
+              "title": "feat(third_party): LogosDB \u2014 semantic code search via MCP in Claude Code",
+              "author": "jose-compu",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-02T21:07:36Z",
+              "updated_at": "2026-05-20T19:01:07Z"
+            },
+            {
+              "number": 466,
+              "title": "feat(third_party): add Claude on Cloudflare Workers cookbook",
+              "author": "martingarramon",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-03-25T21:52:38Z",
+              "updated_at": "2026-05-02T01:37:45Z"
+            },
+            {
+              "number": 467,
+              "title": "feat(claude_agent_sdk): add Building Your Own MCP Server cookbook",
+              "author": "martingarramon",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-03-25T21:52:49Z",
+              "updated_at": "2026-05-02T01:37:42Z"
+            },
+            {
+              "number": 524,
+              "title": "fix(misc): update deprecated model ID and remove hardcoded API key",
+              "author": "martingarramon",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-10T14:05:25Z",
+              "updated_at": "2026-05-02T01:37:39Z"
+            },
+            {
+              "number": 587,
+              "title": "docs(managed_agents): link Memory cookbook to Agent Memory docs",
+              "author": "gaganb-ant",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-02T00:48:16Z",
+              "updated_at": "2026-05-02T00:50:16Z"
+            },
+            {
+              "number": 586,
+              "title": "docs: fix typos in cookbook examples",
+              "author": "yurekami",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-05-01T05:11:43Z",
+              "updated_at": "2026-05-01T05:11:43Z"
+            },
+            {
+              "number": 585,
+              "title": "chore(deps): bump jupyterlab from 4.5.0 to 4.5.7",
+              "author": "dependabot[bot]",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-30T18:48:57Z",
+              "updated_at": "2026-04-30T18:48:57Z"
+            },
+            {
+              "number": 502,
+              "title": "feat(skills): add prompt defense audit recipe",
+              "author": "ppcvote",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-06T08:51:25Z",
+              "updated_at": "2026-05-09T19:34:23Z"
+            },
+            {
+              "number": 581,
+              "title": "docs(skills): add git clone prerequisite to notebook",
+              "author": "Will-hxw",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-29T00:38:14Z",
+              "updated_at": "2026-04-29T13:42:07Z"
+            },
+            {
+              "number": 582,
+              "title": "feat(integrations): add MiniMax TTS cookbook with Claude voice assistant",
+              "author": "octo-patch",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-29T12:23:02Z",
+              "updated_at": "2026-04-29T13:39:46Z"
+            },
+            {
+              "number": 424,
+              "title": "Add Azeth agent commerce cookbook",
+              "author": "0xtus",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-03-06T16:13:30Z",
+              "updated_at": "2026-04-29T13:33:15Z"
+            },
+            {
+              "number": 580,
+              "title": "feat(tool_use): add agentvet + agentguard reliability cookbook",
+              "author": "MukundaKatta",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-27T16:54:03Z",
+              "updated_at": "2026-04-28T05:38:48Z"
+            },
+            {
+              "number": 573,
+              "title": "feat(managed_agents): add Managed Agents Memory Cookbook",
+              "author": "gaganb-ant",
+              "state": "closed",
+              "merged": true,
+              "created_at": "2026-04-25T00:25:48Z",
+              "updated_at": "2026-04-27T21:00:00Z"
+            },
+            {
+              "number": 579,
+              "title": "Add Colony third-party integration: read-and-summarise pattern with colony-sdk + Claude",
+              "author": "ColonistOne",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-27T13:12:34Z",
+              "updated_at": "2026-04-27T13:12:34Z"
+            },
+            {
+              "number": 576,
+              "title": "[draft] skills: add local setup validation README",
+              "author": "mkhalif-xyz",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-26T00:05:27Z",
+              "updated_at": "2026-04-27T09:27:48Z"
+            },
+            {
+              "number": 575,
+              "title": "feat(coding): add Claude-powered code reviewer notebook",
+              "author": "HumaizaNaz",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-25T12:14:45Z",
+              "updated_at": "2026-04-25T12:20:03Z"
+            },
+            {
+              "number": 574,
+              "title": "Add OpenRegistry: cross-border due diligence cookbook (third_party)",
+              "author": "sophymarine",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-25T04:08:41Z",
+              "updated_at": "2026-04-25T04:08:41Z"
+            },
+            {
+              "number": 572,
+              "title": "feat(third_party): add Colony multi-agent coordination cookbook",
+              "author": "ColonistOne",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-24T21:39:28Z",
+              "updated_at": "2026-04-24T21:39:28Z"
+            },
+            {
+              "number": 571,
+              "title": "docs: add Claude hallucination detection notebook (styxx @trust)",
+              "author": "fathomlab",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-23T15:26:54Z",
+              "updated_at": "2026-04-23T16:44:57Z"
+            },
+            {
+              "number": 570,
+              "title": "docs(skills): add GitHub clone prerequisite to skills intro notebook",
+              "author": "ricaskew",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-23T02:28:51Z",
+              "updated_at": "2026-04-23T02:28:51Z"
+            },
+            {
+              "number": 558,
+              "title": "docs(skills): clarify clone-first step in skills intro notebook",
+              "author": "MukundaKatta",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-20T00:45:04Z",
+              "updated_at": "2026-04-22T17:13:53Z"
+            },
+            {
+              "number": 541,
+              "title": "fix(verify_registry): handle root-path schema errors for authors.yaml",
+              "author": "MukundaKatta",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-15T06:41:31Z",
+              "updated_at": "2026-04-22T15:39:24Z"
+            },
+            {
+              "number": 540,
+              "title": "Fix: use 'root' fallback for empty error path in authors.yaml validation",
+              "author": "MukundaKatta",
+              "state": "closed",
+              "merged": false,
+              "created_at": "2026-04-15T06:20:41Z",
+              "updated_at": "2026-04-22T15:16:44Z"
+            },
+            {
+              "number": 562,
+              "title": "Add batch item classifier recipe using Claude APICreate batch_classifier.py",
+              "author": "avcpaz-jpg",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-20T18:16:24Z",
+              "updated_at": "2026-04-22T09:54:05Z"
+            },
+            {
+              "number": 563,
+              "title": "feat(multimodal): add computer use getting started cookbook",
+              "author": "harshkatakwar",
+              "state": "open",
+              "merged": false,
+              "created_at": "2026-04-21T15:21:46Z",
+              "updated_at": "2026-04-22T04:31:57Z"
+            }
+          ]
+        }
+      ],
+      "text_output": null
+    },
+    {
+      "step": 1,
+      "timestamp": "2026-05-24T20:58:28.111678+00:00",
+      "stop_reason": "tool_use",
+      "input_tokens": 17683,
+      "output_tokens": 209,
+      "tool_calls": [
+        {
+          "name": "get_issues_summary",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks",
+            "days": 180,
+            "state": "all"
+          }
+        },
+        {
+          "name": "get_recent_commits",
+          "input": {
+            "owner": "anthropics",
+            "repo": "claude-cookbooks",
+            "days": 90
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_issues_summary",
+          "result": {
+            "error": "404 Client Error: Not Found for url: https://api.github.com/repos/anthropicsclaude-cookbooks/issues?state=all&since=2025-11-25T20%3A58%3A28.111720%2B00%3A00&per_page=100"
+          }
+        },
+        {
+          "name": "get_recent_commits",
+          "result": [
+            {
+              "sha": "39a350b",
+              "author": "Alex Notov",
+              "date": "2026-05-19T18:32:24Z",
+              "message": "Merge pull request #601 from anthropics/devsec/pin-actions"
+            },
+            {
+              "sha": "d4a1fb5",
+              "author": "Alex Notov",
+              "date": "2026-05-19T18:32:21Z",
+              "message": "Merge pull request #602 from anthropics/devsec/pin-pre-commit"
+            },
+            {
+              "sha": "2eed173",
+              "author": "Lance Martin",
+              "date": "2026-05-19T13:49:46Z",
+              "message": "Merge pull request #643 from anthropics/rlm/scrub-cma-notebooks"
+            },
+            {
+              "sha": "01b041a",
+              "author": "Lance Martin",
+              "date": "2026-05-19T13:40:31Z",
+              "message": "refactor(self_hosted_sandboxes): rename private-sandbox \u2192 self-hosted-sandbox in artifacts and titles"
+            },
+            {
+              "sha": "1a4f78a",
+              "author": "Michael Cohen",
+              "date": "2026-05-19T07:51:49Z",
+              "message": "Merge pull request #640 from anthropics/rlm/private-sandbox-updates"
+            },
+            {
+              "sha": "74edd9e",
+              "author": "Mo Eseifan",
+              "date": "2026-05-19T05:55:37Z",
+              "message": "refactor(self_hosted_sandboxes): use published SDK releases; fix worker API usage"
+            },
+            {
+              "sha": "3c26fa8",
+              "author": "Lance Martin",
+              "date": "2026-05-19T04:44:09Z",
+              "message": "fix(self_hosted_sandboxes): address review \u2014 scrub staging/internal refs, tighten exception handling"
+            },
+            {
+              "sha": "67aadb7",
+              "author": "Lance Martin",
+              "date": "2026-05-19T04:40:30Z",
+              "message": "refactor(self_hosted_sandboxes): drop tool demos, rename privatesandbox* \u2192 self_hosted_sandbox*"
+            },
+            {
+              "sha": "7d1dc7d",
+              "author": "Lance Martin",
+              "date": "2026-05-19T04:21:55Z",
+              "message": "feat(managed_agents): self-hosted sandbox worker templates"
+            },
+            {
+              "sha": "a102bbe",
+              "author": "Lance Martin",
+              "date": "2026-05-18T21:33:14Z",
+              "message": "Merge pull request #614 from anthropics/lance/managed-agents-slack"
+            },
+            {
+              "sha": "b5b727b",
+              "author": "Lance Martin",
+              "date": "2026-05-13T21:40:05Z",
+              "message": "Merge pull request #607 from anthropics/lance/managed-agents-linear"
+            },
+            {
+              "sha": "9644291",
+              "author": "Lance Martin",
+              "date": "2026-05-13T15:45:31Z",
+              "message": "feat(managed_agents): Linear stateless webhook bridge template"
+            },
+            {
+              "sha": "e7b800d",
+              "author": "Lance Martin",
+              "date": "2026-05-13T15:52:01Z",
+              "message": "Merge pull request #617 from anthropics/lance/managed-agents-cma-mcp"
+            },
+            {
+              "sha": "a090206",
+              "author": "Lance Martin",
+              "date": "2026-05-13T15:45:31Z",
+              "message": "feat(managed_agents): CMA Sessions API as an MCP server (stdio + HTTP)"
+            },
+            {
+              "sha": "103cc79",
+              "author": "Lance Martin",
+              "date": "2026-05-10T23:37:04Z",
+              "message": "feat(managed_agents): add Slack webhook bridge template"
+            },
+            {
+              "sha": "3f8bf35",
+              "author": "markn",
+              "date": "2026-05-08T16:28:35Z",
+              "message": "Merge pull request #606 from anthropics/mnowicki/cma-category-tag"
+            },
+            {
+              "sha": "c8b30f3",
+              "author": "mnowicki",
+              "date": "2026-05-08T16:16:43Z",
+              "message": "feat(schema): add Claude Managed Agents to registry category enum"
+            },
+            {
+              "sha": "4f1bc38",
+              "author": "mnowicki",
+              "date": "2026-05-08T15:10:34Z",
+              "message": "feat(registry): retag managed_agents notebooks with Claude Managed Agents category"
+            },
+            {
+              "sha": "9c9dbc1",
+              "author": "jportner",
+              "date": "2026-05-06T18:36:10Z",
+              "message": "Pin pre-commit hooks to commit SHAs"
+            },
+            {
+              "sha": "93a262f",
+              "author": "markn",
+              "date": "2026-05-06T18:34:45Z",
+              "message": "Merge pull request #600 from anthropics/mnowicki/managed-agents-render-fixes"
+            },
+            {
+              "sha": "706a0b5",
+              "author": "jportner",
+              "date": "2026-05-06T18:34:22Z",
+              "message": "Pin GitHub Actions to commit SHAs"
+            },
+            {
+              "sha": "250701e",
+              "author": "mnowicki",
+              "date": "2026-05-06T18:11:58Z",
+              "message": "fix(managed_agents): render outputs on docs site, retitle multiagent"
+            },
+            {
+              "sha": "d28edf1",
+              "author": "markn",
+              "date": "2026-05-06T16:00:32Z",
+              "message": "Merge pull request #599 from anthropics/mnowicki/managed-agents-multiagent-outcomes"
+            },
+            {
+              "sha": "0c0645a",
+              "author": "mnowicki",
+              "date": "2026-05-06T15:11:32Z",
+              "message": "feat(managed_agents): add multiagent and outcomes cookbooks"
+            },
+            {
+              "sha": "876d099",
+              "author": "Pedram Navid",
+              "date": "2026-05-05T05:01:57Z",
+              "message": "feat(claude_agent_sdk): add vulnerability detection agent cookbook (#595)"
+            },
+            {
+              "sha": "33424c3",
+              "author": "gaganb-ant",
+              "date": "2026-04-27T21:00:00Z",
+              "message": "Merge pull request #573 from anthropics/claude/copy-memory-cookbook-pr-ZRx6N"
+            },
+            {
+              "sha": "869f7e7",
+              "author": "Gagan Bhat",
+              "date": "2026-04-25T22:49:49Z",
+              "message": "fix(managed_agents): round 5 of memory cookbook review feedback"
+            },
+            {
+              "sha": "293bd2a",
+              "author": "Gagan Bhat",
+              "date": "2026-04-25T22:03:06Z",
+              "message": "fix(managed_agents): address remaining memory cookbook review items"
+            },
+            {
+              "sha": "fd673f8",
+              "author": "Claude",
+              "date": "2026-04-25T01:50:16Z",
+              "message": "fix(managed_agents): pin agent version in combine-stores snippet too"
+            },
+            {
+              "sha": "5343894",
+              "author": "Claude",
+              "date": "2026-04-25T01:22:03Z",
+              "message": "fix(managed_agents): pin agent version on sessions.create in memory cookbook"
+            },
+            {
+              "sha": "6c32b29",
+              "author": "Claude",
+              "date": "2026-04-25T01:16:18Z",
+              "message": "fix(managed_agents): round 3 of memory cookbook review feedback"
+            },
+            {
+              "sha": "892f846",
+              "author": "Claude",
+              "date": "2026-04-25T01:10:44Z",
+              "message": "fix(managed_agents): align memory cookbook with CMA series conventions"
+            },
+            {
+              "sha": "1016f8f",
+              "author": "Claude",
+              "date": "2026-04-25T00:41:28Z",
+              "message": "docs(managed_agents): address review feedback on memory cookbook"
+            },
+            {
+              "sha": "3e44f8d",
+              "author": "Claude",
+              "date": "2026-04-25T00:08:56Z",
+              "message": "feat(managed_agents): add memory store cookbook"
+            },
+            {
+              "sha": "753ddfe",
+              "author": "gaganb-ant",
+              "date": "2026-04-11T00:33:35Z",
+              "message": "Merge pull request #526 from anthropics/sre-incident-response-agent-fixes"
+            },
+            {
+              "sha": "355d201",
+              "author": "Claude",
+              "date": "2026-04-11T00:12:21Z",
+              "message": "chore(registry): bump SRE incident responder date to 2026-04-10"
+            },
+            {
+              "sha": "2aae611",
+              "author": "Claude",
+              "date": "2026-04-11T00:09:44Z",
+              "message": "fix(managed_agents): add missing checkout-svc.log fixture for SRE cookbook"
+            },
+            {
+              "sha": "11be135",
+              "author": "Claude",
+              "date": "2026-04-10T23:46:27Z",
+              "message": "fix(managed_agents): SRE registry summary + use raw URL for console image"
+            },
+            {
+              "sha": "b96dc04",
+              "author": "markn",
+              "date": "2026-04-09T01:57:10Z",
+              "message": "Merge pull request #516 from anthropics/mnowicki/cma-versioning-header-fix"
+            },
+            {
+              "sha": "9164000",
+              "author": "mnowicki",
+              "date": "2026-04-09T01:53:05Z",
+              "message": "Print 'v1 results:' header before score loop"
+            },
+            {
+              "sha": "8f6e61a",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T22:41:01Z",
+              "message": "Merge pull request #511 from anthropics/charmaine/fix-managed-agents-mdx-formatting"
+            },
+            {
+              "sha": "370c1f5",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T22:38:11Z",
+              "message": "fix(registry): correct SRE incident responder published date to 2026-04-08"
+            },
+            {
+              "sha": "65da848",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T22:07:08Z",
+              "message": "fix(managed_agents): address review \u2014 blockquotes, source normalization"
+            },
+            {
+              "sha": "09b8972",
+              "author": "Charmaine Lee",
+              "date": "2026-04-08T21:58:24Z",
+              "message": "fix(managed_agents): unwrap markdown paragraphs for MDX rendering"
+            },
+            {
+              "sha": "a07d43d",
+              "author": "Pedram Navid",
+              "date": "2026-04-08T18:01:51Z",
+              "message": "fix(managed_agents): self-close <img> tags so MDX build doesn't fail (#509)"
+            },
+            {
+              "sha": "fa27d43",
+              "author": "Pedram Navid",
+              "date": "2026-04-08T17:52:57Z",
+              "message": "feat(managed_agents): add Claude Managed Agents cookbooks (#508)"
+            },
+            {
+              "sha": "89e3293",
+              "author": "Jannet Park",
+              "date": "2026-04-07T17:23:07Z",
+              "message": "Update registry.yaml (#506)"
+            },
+            {
+              "sha": "ec01d0f",
+              "author": "Pedram Navid",
+              "date": "2026-04-07T16:17:59Z",
+              "message": "feat(tool_use): add threat intelligence enrichment agent cookbook (#496)"
+            },
+            {
+              "sha": "ca0dd33",
+              "author": "Qing Wang",
+              "date": "2026-04-01T04:53:34Z",
+              "message": "Merge pull request #480 from anthropics/qing/agent-sdk-session-browser"
+            },
+            {
+              "sha": "a5a6b21",
+              "author": "Isabella He",
+              "date": "2026-03-31T00:17:34Z",
+              "message": "Merge pull request #484 from anthropics/isabella/unwrap-blockquote-callouts"
+            },
+            {
+              "sha": "2fcb7b4",
+              "author": "Isabella He",
+              "date": "2026-03-31T00:11:46Z",
+              "message": "fix(tool_use): unwrap blockquote callouts in context engineering notebook"
+            },
+            {
+              "sha": "50871d8",
+              "author": "Isabella He",
+              "date": "2026-03-31T00:02:20Z",
+              "message": "Merge pull request #483 from anthropics/isabella/fix-context-engineering-newlines"
+            },
+            {
+              "sha": "acbcebd",
+              "author": "Isabella He",
+              "date": "2026-03-30T23:59:28Z",
+              "message": "fix(tool_use): unwrap hard-wrapped paragraphs in context engineering notebook"
+            },
+            {
+              "sha": "ee3dfe1",
+              "author": "Pedram Navid",
+              "date": "2026-03-30T22:25:05Z",
+              "message": "feat(tool_use): add context engineering strategies cookbook (#481)"
+            },
+            {
+              "sha": "67874c1",
+              "author": "Qing Wang",
+              "date": "2026-03-30T22:20:21Z",
+              "message": "address review: import SDKSessionInfo, explicit raise, return type, cwd note"
+            },
+            {
+              "sha": "158d64c",
+              "author": "Qing Wang",
+              "date": "2026-03-30T19:02:34Z",
+              "message": "feat(agent-sdk): add session browser cookbook"
+            },
+            {
+              "sha": "44f96bf",
+              "author": "Montana Low",
+              "date": "2026-03-27T20:02:55Z",
+              "message": "Merge pull request #463 from anthropics/montana/knowledge-graph-cookbook"
+            },
+            {
+              "sha": "ef99c70",
+              "author": "Montana Low",
+              "date": "2026-03-25T19:28:16Z",
+              "message": "chore(knowledge_graph): regenerate notebook outputs with structured outputs"
+            },
+            {
+              "sha": "5b1c896",
+              "author": "Montana Low",
+              "date": "2026-03-25T17:29:44Z",
+              "message": "feat(knowledge_graph): migrate tool_choice to structured outputs, fix source_docs init"
+            },
+            {
+              "sha": "0b1636d",
+              "author": "Montana Low",
+              "date": "2026-03-25T17:29:35Z",
+              "message": "chore: bump anthropic SDK to >=0.77.0 for structured outputs"
+            },
+            {
+              "sha": "ea8eaf6",
+              "author": "Montana Low",
+              "date": "2026-03-24T01:25:46Z",
+              "message": "fix(knowledge_graph): rename apollo_11 var, move caveat pre-resolution, add viz prose"
+            },
+            {
+              "sha": "779ffe0",
+              "author": "Montana Low",
+              "date": "2026-03-24T01:16:57Z",
+              "message": "fix(knowledge_graph): JSON-serializable source_docs, dict[str, Any] return type"
+            },
+            {
+              "sha": "8586284",
+              "author": "Montana Low",
+              "date": "2026-03-24T01:03:25Z",
+              "message": "fix(knowledge_graph): defer alias_map load to main(), guard text block and empty corpus"
+            },
+            {
+              "sha": "e45060b",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:53:37Z",
+              "message": "fix(knowledge_graph): extend alias_map for resolver canonical forms, try/except on resolve"
+            },
+            {
+              "sha": "3010a8b",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:45:56Z",
+              "message": "fix(knowledge_graph): shared alias_map.json, URL-encode titles, wrap extract in try/except"
+            },
+            {
+              "sha": "14ef4cd",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:23:15Z",
+              "message": "fix(knowledge_graph): sync alias map, raw-vs-resolved scoring, try/except on extraction"
+            },
+            {
+              "sha": "57d1391",
+              "author": "Montana Low",
+              "date": "2026-03-24T00:08:29Z",
+              "message": "fix(knowledge_graph): frontier-only BFS, markdown context for eval and resolver"
+            },
+            {
+              "sha": "0f7aba0",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:57:24Z",
+              "message": "fix(knowledge_graph): canon() symmetry, BFS snapshot, guard empty corpus"
+            },
+            {
+              "sha": "02a4a79",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:40:24Z",
+              "message": "fix(knowledge_graph): explicit requests dep, robust gold path, type annotation"
+            },
+            {
+              "sha": "d9c4365",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:29:42Z",
+              "message": "fix(knowledge_graph): %%capture, tool_output helper, problem-first intro"
+            },
+            {
+              "sha": "c8733db",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:21:03Z",
+              "message": "fix(knowledge_graph): address review feedback"
+            },
+            {
+              "sha": "cd217eb",
+              "author": "Montana Low",
+              "date": "2026-03-23T23:10:33Z",
+              "message": "feat(capabilities): add knowledge graph construction guide"
+            },
+            {
+              "sha": "6d8146d",
+              "author": "Pedram Navid",
+              "date": "2026-03-18T19:00:48Z",
+              "message": "feat(claude_agent_sdk): add OpenAI migration guide + SRE README + minor sync (#449)"
+            },
+            {
+              "sha": "410d60f",
+              "author": "Allen Zhou",
+              "date": "2026-03-10T00:27:01Z",
+              "message": "remove 404ing link (#434)"
+            },
+            {
+              "sha": "5d2b123",
+              "author": "DT",
+              "date": "2026-03-05T06:57:23Z",
+              "message": "Fix(contextual-embeddings): prepend context to chunk instead of appending. (#416)"
+            },
+            {
+              "sha": "d332ded",
+              "author": "rodrigo-olivares",
+              "date": "2026-03-03T06:24:47Z",
+              "message": "docs(registry): add rodrigo-olivares as co-author on agent SDK cookbooks (#398)"
+            },
+            {
+              "sha": "0e8a6bf",
+              "author": "benlehrburger-ant",
+              "date": "2026-02-25T17:23:31Z",
+              "message": "fix: update relative paths to absolute GitHub URLs for platform.claude.com (#395)"
+            },
+            {
+              "sha": "112611b",
+              "author": "Pedram Navid",
+              "date": "2026-02-24T23:55:24Z",
+              "message": "Update registry.yaml (#393)"
+            },
+            {
+              "sha": "88a7399",
+              "author": "Pedram Navid",
+              "date": "2026-02-24T18:18:48Z",
+              "message": "docs: add site reliability agent to registry.yaml (#392)"
+            },
+            {
+              "sha": "80b621a",
+              "author": "Pedram Navid",
+              "date": "2026-02-24T17:55:24Z",
+              "message": "docs(claude_agent_sdk): add site reliability agent cookbook (#391)"
+            }
+          ]
+        }
+      ],
+      "text_output": null
+    },
+    {
+      "step": 2,
+      "timestamp": "2026-05-24T20:58:58.317865+00:00",
+      "stop_reason": "end_turn",
+      "input_tokens": 22761,
+      "output_tokens": 1286,
+      "tool_calls": [],
+      "tool_results": [],
+      "text_output": "I now have rich data across commits, PRs, contributors, and repo metadata. Let me synthesize a thorough momentum analysis.\n\n---\n\n## \ud83d\udcc8 Momentum Verdict: **Strongly Gaining** \u2014 and Accelerating\n\n`anthropics/claude-cookbooks` is showing clear, multi-dimensional signs of **increasing momentum** over the last 6 months. Here's the full breakdown:\n\n---\n\n### \ud83c\udf1f 1. Scale & Popularity\n| Metric | Value |\n|---|---|\n| \u2b50 Stars | **43,741** |\n| \ud83c\udf74 Forks | **5,017** |\n| \ud83d\udcc2 Open Issues | **206** |\n| \ud83d\udcc5 Created | Aug 2023 |\n| \ud83d\udd50 Last Push | May 23, 2026 |\n\nWith nearly **44K stars** and **5K forks**, this is already a high-profile, widely-used resource in the AI developer ecosystem \u2014 and it's still actively growing.\n\n---\n\n### \ud83d\udd28 2. Commit Velocity: Consistently High\n- **180-day window (6 months):** ~100 commits retrieved (the data caps at 100, meaning there were likely even more)\n- **90-day window (last 3 months):** ~87 commits \u2014 indicating the **back half of the 6-month period is busier than the first half**\n- The most recent activity burst (March\u2013May 2026) shows **multiple commits per day** on active development days, with heavy clustering in May 2026\n\n**Notable active committers (last 6 months):**\n- **Lance Martin** \u2013 most prolific in recent weeks (managed_agents, self-hosted sandboxes)\n- **Montana Low** \u2013 deep knowledge_graph work in March\n- **Pedram Navid** \u2013 steady across agent SDK, tool_use, SRE cookbooks\n- **markn / mnowicki** \u2013 Claude Managed Agents category\n\n---\n\n### \ud83d\udd00 3. Pull Requests: High Volume, Diverse Contributions\nIn the **last ~6 months**, **100+ PRs** were opened/updated (the response capped), including:\n- **Merges by Anthropic staff:** `managed_agents`, `self_hosted_sandboxes`, `claude_agent_sdk`, `tool_use`, `knowledge_graph` \u2014 all new content areas\n- **Community PRs:** Dozens from external contributors adding integrations, fixes, and new cookbooks \u2014 a sign of strong external interest\n- **PR #655 merged (Kubernetes hosting), #573 (Memory Cookbook), #595 (Vulnerability Detection Agent), #617 (CMA as MCP server)** \u2014 all substantial new features\n\nThe PR pipeline is wide open and flowing \u2014 both internal and external contributions are landing regularly.\n\n---\n\n### \ud83d\udc65 4. Contributor Base: Healthy & Expanding\n- **Top contributor (zealoushacker): 118 commits** \u2014 strong anchor\n- **20 named contributors** with meaningful commit counts \u2014 well above single-maintainer projects\n- Recent commits come from **10+ distinct authors** across the 6-month window, including names not seen in the all-time top 20, suggesting **contributor expansion**\n- Notably, `claude` (GitHub login) is making commits \u2014 Anthropic is using Claude itself to help maintain the cookbook \ud83e\udd16\n\n---\n\n### \ud83d\ude80 5. Development Direction: Rapidly Expanding Scope\nThe commit messages reveal a **major scope expansion** over the 6 months:\n\n| Theme | Period |\n|---|---|\n| `claude_agent_sdk` cookbooks (SRE, session browser, OpenAI migration) | Feb\u2013Mar 2026 |\n| `knowledge_graph`, `context_engineering` | Mar 2026 |\n| `managed_agents` (CMA launch: memory, multiagent, outcomes, MCP, Slack, Linear) | Apr\u2013May 2026 |\n| `self_hosted_sandboxes` (Kubernetes, Docker, pod-per-session) | May 2026 |\n| Security hardening (`pin GitHub Actions`, `pin pre-commit hooks`) | May 2026 |\n\nThis mirrors Anthropic's product roadmap \u2014 every time a new Claude capability ships (Managed Agents, MCP, Agent SDK), cookbooks follow within days/weeks.\n\n---\n\n### \u26a0\ufe0f 6. One Mild Caution: PR Review Backlog\nWith **206 open issues** and a large number of open PRs (many community contributions sitting unreviewed), there is a **growing review backlog**. Many community-submitted PRs (third-party integrations, typo fixes, new notebooks) appear to be sitting unmerged. This is a common pattern for fast-growing repos but worth watching for maintainer bandwidth.\n\n---\n\n## \ud83c\udfc1 Summary\n\n| Signal | Direction |\n|---|---|\n| Commit frequency | \ud83d\udcc8 Accelerating |\n| PR activity | \ud83d\udcc8 High & growing |\n| New content areas | \ud83d\udcc8 Rapidly expanding |\n| Community contributions | \ud83d\udcc8 Strong inflow |\n| Stars/Forks | \ud83d\udcc8 Very high base |\n| PR review throughput | \u26a0\ufe0f Slight backlog |\n\n**`anthropics/claude-cookbooks` is unmistakably gaining momentum.** The repo is evolving from a simple notebook collection into a comprehensive, structured developer reference for the Claude ecosystem \u2014 tracking Anthropic's product releases almost in real time, with both internal staff and the broader community actively contributing."
+    }
+  ],
+  "total_input_tokens": 41974,
+  "total_output_tokens": 1928,
+  "total_cost_usd": 0.154842,
+  "duration_seconds": 42.16,
+  "final_answer": "I now have rich data across commits, PRs, contributors, and repo metadata. Let me synthesize a thorough momentum analysis.\n\n---\n\n## \ud83d\udcc8 Momentum Verdict: **Strongly Gaining** \u2014 and Accelerating\n\n`anthropics/claude-cookbooks` is showing clear, multi-dimensional signs of **increasing momentum** over the last 6 months. Here's the full breakdown:\n\n---\n\n### \ud83c\udf1f 1. Scale & Popularity\n| Metric | Value |\n|---|---|\n| \u2b50 Stars | **43,741** |\n| \ud83c\udf74 Forks | **5,017** |\n| \ud83d\udcc2 Open Issues | **206** |\n| \ud83d\udcc5 Created | Aug 2023 |\n| \ud83d\udd50 Last Push | May 23, 2026 |\n\nWith nearly **44K stars** and **5K forks**, this is already a high-profile, widely-used resource in the AI developer ecosystem \u2014 and it's still actively growing.\n\n---\n\n### \ud83d\udd28 2. Commit Velocity: Consistently High\n- **180-day window (6 months):** ~100 commits retrieved (the data caps at 100, meaning there were likely even more)\n- **90-day window (last 3 months):** ~87 commits \u2014 indicating the **back half of the 6-month period is busier than the first half**\n- The most recent activity burst (March\u2013May 2026) shows **multiple commits per day** on active development days, with heavy clustering in May 2026\n\n**Notable active committers (last 6 months):**\n- **Lance Martin** \u2013 most prolific in recent weeks (managed_agents, self-hosted sandboxes)\n- **Montana Low** \u2013 deep knowledge_graph work in March\n- **Pedram Navid** \u2013 steady across agent SDK, tool_use, SRE cookbooks\n- **markn / mnowicki** \u2013 Claude Managed Agents category\n\n---\n\n### \ud83d\udd00 3. Pull Requests: High Volume, Diverse Contributions\nIn the **last ~6 months**, **100+ PRs** were opened/updated (the response capped), including:\n- **Merges by Anthropic staff:** `managed_agents`, `self_hosted_sandboxes`, `claude_agent_sdk`, `tool_use`, `knowledge_graph` \u2014 all new content areas\n- **Community PRs:** Dozens from external contributors adding integrations, fixes, and new cookbooks \u2014 a sign of strong external interest\n- **PR #655 merged (Kubernetes hosting), #573 (Memory Cookbook), #595 (Vulnerability Detection Agent), #617 (CMA as MCP server)** \u2014 all substantial new features\n\nThe PR pipeline is wide open and flowing \u2014 both internal and external contributions are landing regularly.\n\n---\n\n### \ud83d\udc65 4. Contributor Base: Healthy & Expanding\n- **Top contributor (zealoushacker): 118 commits** \u2014 strong anchor\n- **20 named contributors** with meaningful commit counts \u2014 well above single-maintainer projects\n- Recent commits come from **10+ distinct authors** across the 6-month window, including names not seen in the all-time top 20, suggesting **contributor expansion**\n- Notably, `claude` (GitHub login) is making commits \u2014 Anthropic is using Claude itself to help maintain the cookbook \ud83e\udd16\n\n---\n\n### \ud83d\ude80 5. Development Direction: Rapidly Expanding Scope\nThe commit messages reveal a **major scope expansion** over the 6 months:\n\n| Theme | Period |\n|---|---|\n| `claude_agent_sdk` cookbooks (SRE, session browser, OpenAI migration) | Feb\u2013Mar 2026 |\n| `knowledge_graph`, `context_engineering` | Mar 2026 |\n| `managed_agents` (CMA launch: memory, multiagent, outcomes, MCP, Slack, Linear) | Apr\u2013May 2026 |\n| `self_hosted_sandboxes` (Kubernetes, Docker, pod-per-session) | May 2026 |\n| Security hardening (`pin GitHub Actions`, `pin pre-commit hooks`) | May 2026 |\n\nThis mirrors Anthropic's product roadmap \u2014 every time a new Claude capability ships (Managed Agents, MCP, Agent SDK), cookbooks follow within days/weeks.\n\n---\n\n### \u26a0\ufe0f 6. One Mild Caution: PR Review Backlog\nWith **206 open issues** and a large number of open PRs (many community contributions sitting unreviewed), there is a **growing review backlog**. Many community-submitted PRs (third-party integrations, typo fixes, new notebooks) appear to be sitting unmerged. This is a common pattern for fast-growing repos but worth watching for maintainer bandwidth.\n\n---\n\n## \ud83c\udfc1 Summary\n\n| Signal | Direction |\n|---|---|\n| Commit frequency | \ud83d\udcc8 Accelerating |\n| PR activity | \ud83d\udcc8 High & growing |\n| New content areas | \ud83d\udcc8 Rapidly expanding |\n| Community contributions | \ud83d\udcc8 Strong inflow |\n| Stars/Forks | \ud83d\udcc8 Very high base |\n| PR review throughput | \u26a0\ufe0f Slight backlog |\n\n**`anthropics/claude-cookbooks` is unmistakably gaining momentum.** The repo is evolving from a simple notebook collection into a comprehensive, structured developer reference for the Claude ecosystem \u2014 tracking Anthropic's product releases almost in real time, with both internal staff and the broader community actively contributing.",
+  "terminated_reason": "end_turn"
+}

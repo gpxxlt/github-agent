@@ -130,3 +130,20 @@ Purpose: debuggability and eval. When the agent answers wrong, the trace must re
   - `GET /repos/{owner}/{repo}/issues?state=...&since=...` — **note: also returns PRs**. Filter out items where `pull_request` field is present to get issues only.
   - `GET /repos/{owner}/{repo}/pulls?state=...` — PRs
 - **Pagination**: default 30/page, use `per_page=100`; for MVP, first page is acceptable.
+
+
+---
+
+# Coding Guidelines
+
+0. Before any file deletion, always ask me first. Do not silently delete anything even if you think it unnecessary.
+1. Match the style, naming, and patterns of the existing codebase before introducing new conventions.
+2. Prefer small, focused changes; don't refactor unrelated code unless asked.
+3. Read related files before editing — understand callers and dependencies first.
+4. Write code that fails loudly: validate inputs, raise on unexpected state, avoid silent fallbacks.
+5. No dead code, no commented-out blocks, no TODOs left behind. Delete what isn't used.
+6. Add types and docstrings to public functions; skip obvious inline comments.
+7. If a task is ambiguous, ask one clarifying question instead of guessing.
+8. Surface assumptions and tradeoffs explicitly in your response, not just in code.
+
+TO BE ADDED
