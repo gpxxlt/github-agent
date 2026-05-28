@@ -10,9 +10,19 @@ from anthropic.types import MessageParam
 
 from tools import TOOL_REGISTRY, TOOLS
 
-MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-4-6")
-MAX_STEPS = 10
-MAX_OUTPUT_TOKENS = 4096
+MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-4-5")
+INPUT_COST = {
+    "claude-opus-4-7":   5,
+    "claude-sonnet-4-6": 3,
+    "claude-haiku-4-5":  1,
+}
+OUTPUT_COST = {
+    "claude-opus-4-7":   25,
+    "claude-sonnet-4-6": 15,
+    "claude-haiku-4-5":  5,
+}
+MAX_STEPS = 5
+MAX_OUTPUT_TOKENS = 2048
 TRACES_DIR = "traces"
 
 client = anthropic.Anthropic()
@@ -114,7 +124,7 @@ def run(owner: str, repo: str, question: str) -> dict:
 
     # Sonnet pricing as of 2026: $3/$15 per 1M tokens in/out
     # See https://platform.claude.com/docs/en/about-claude/pricing
-    cost_usd = (total_input_tokens * 3 + total_output_tokens * 15) / 1_000_000
+    cost_usd = (total_input_tokens * INPUT_COST[MODEL] + total_output_tokens * OUTPUT_COST[MODEL]) / 1_000_000
 
     trace = {
         "query": question,

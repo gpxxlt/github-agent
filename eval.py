@@ -52,7 +52,6 @@ def check(trace: dict, must_contain: list[str]) -> tuple[bool, list[str], list[s
 
 EVAL_RESULTS_DIR = "eval_results"
 
-
 def main():
     results = []
     eval_start = time.monotonic()
@@ -103,7 +102,7 @@ def main():
 
     os.makedirs(EVAL_RESULTS_DIR, exist_ok=True)
     slug = timestamp.strftime("%Y%m%dT%H%M%S")
-    output_path = os.path.join(EVAL_RESULTS_DIR, f"eval_{OWNER}_{REPO}_{slug}.json")
+    output_path = os.path.join(EVAL_RESULTS_DIR, f"{OWNER}_{REPO}_{slug}.json")
     with open(output_path, "w") as f:
         json.dump({
             "owner": OWNER,

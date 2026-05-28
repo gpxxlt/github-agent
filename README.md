@@ -37,8 +37,14 @@ python3 agent.py anthropics claude-cookbooks "Who are the top contributors?"
 python3 agent.py microsoft playwright "What is the primary coding language of the repo?"
 ```
 
-You can also edit eval questions in `eval.py`. Command for running the eval harness:
+The new modular eval harness lives under `eval/`. Run it as a module from the project root:
 
 ```bash
-python3 eval.py
+python3 -m eval.eval_loop                        # all defaults: 3 cases, both graders
+python3 -m eval.eval_loop --k 5 --code-grade     # 5 cases, rule-based only
 ```
+
+Note: `python3 eval/eval_loop.py` (direct script invocation) won't work — use `-m` form above.
+
+## Notes
+- Time is adjusted to UTC across the project.

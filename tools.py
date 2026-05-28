@@ -195,6 +195,7 @@ TOOLS: list[ToolParam] = [
             by frequency. Filters out pull requests automatically.
             Use to gauge project health, common pain points, and maintainence responsiveness. May also use to 
             assess dynamics between community and developers.
+            Note that this tool returns only items on the first page, with max 100 items on each page.
         """,
         "input_schema": {
             "type": "object",
@@ -222,6 +223,7 @@ TOOLS: list[ToolParam] = [
             Returns pull requests updated within the last N (default 30) days, including title, author,
             state, and whether the PR was merged.
             Use to understand the recent direction of development, review throughput, and openess of the project.
+            Note that this tool returns only items on the first page, with max 100 items on each page.
         """,
         "input_schema": {
             "type": "object",
